@@ -16,9 +16,9 @@ To make automated PR reviews safer for production and regulated environments, th
 
 ---
 
-## Original Project Documentation
+## Documentation
 
-# KeployAI Code Review Action
+# PR Guard Agent - Code Review Action
 
 [![GitHub Marketplace](https://img.shields.io/badge/Marketplace-Smart%20AI%20Code%20Review-blue.svg?colorA=24292e&colorB=0366d6&style=flat&longCache=true&logo=github)](https://github.com/marketplace/actions/smart-ai-code-review-action)
 
@@ -50,7 +50,7 @@ permissions:
 This configuration uses the default settings and is the quickest way to get started. Create a file like `.github/workflows/code-review.yml`:
 
 ```yaml
-name: KeployAI Code Review
+name: AI Code Review
 
 on:
   pull_request:
@@ -70,7 +70,7 @@ jobs:
           fetch-depth: 0 # Required to get the full git history for diffing
 
       - name: Run Smart AI Code Review
-        uses: keploy/code-review-agent@v1
+        uses: AviralNITW/pr-guard-agent@main
         with:
           github-token: ${{ secrets.GH_TOKEN }}
 ```
@@ -80,7 +80,7 @@ jobs:
 This configuration customizes the models, temperature, and file patterns.
 
 ```yaml
-name: Advanced KeployAI Code Review
+name: Advanced AI Code Review
 
 on:
   pull_request:
@@ -100,7 +100,7 @@ jobs:
           fetch-depth: 0
 
       - name: Run Smart AI Code Review
-        uses: keploy/code-review-agent@v1
+        uses: AviralNITW/pr-guard-agent@main
         with:
           github-token: ${{ secrets.GH_TOKEN }}
           model: 'gpt-4o'
