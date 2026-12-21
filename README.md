@@ -1,8 +1,6 @@
 # pr-guard-agent
 
-> **Upstream Attribution (MIT License):** Built on top of [keploy/code-review-agent](https://github.com/keploy/code-review-agent) (Copyright (c) 2025 Keploy). The original `LICENSE` file, Go module structure, and multi-provider fallback architecture remain intact.
-
-## Custom Extensions Added in This Fork
+## Custom Extensions
 
 To make automated PR reviews safer for production and regulated environments, this repository adds deterministic pre-LLM security checks before any diff leaves CI:
 
